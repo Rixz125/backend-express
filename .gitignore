@@ -1,0 +1,6 @@
+node_modules/
+.env
+uploads/absensi/
+uploads/siswa/
+*.log
+npm-debug.log*
